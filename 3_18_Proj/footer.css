@@ -1,0 +1,12 @@
+div#footer.row {
+    display: inline-block;
+    gap: 5px;
+    /* space between columns */
+    background-color: white;
+    margin-top: 16px;
+    padding: 1em;
+    height: 3in;
+    width: 100%;
+    border: solid 1px black;
+    border-radius: 10px;
+}

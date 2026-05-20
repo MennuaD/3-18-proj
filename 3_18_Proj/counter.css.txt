@@ -1,0 +1,45 @@
+/* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+    padding: 20px;
+    zoom: 0.50;
+    /* Scale down to 75% */
+}
+
+/* Header styling */
+.header {
+    color: black;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Flex container for the two columns */
+.row {
+    display: flex;
+    gap: 5px;
+    /* space between columns */
+    background-color: black;
+}
+
+/* Column styling */
+.column {
+    background-color: #f2f2f2;
+    padding: 20px;
+    flex: 1;
+    /* each column takes equal width */
+    border-radius: 5px;
+}
+
+/* Optional: make columns stack on small screens */
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+    }
+}

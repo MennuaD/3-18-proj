@@ -1,0 +1,82 @@
+ * {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+     font-size: 1.5rem;
+ }
+
+ body {
+     font-family: Arial, sans-serif;
+     padding: 20px;
+     background: #f5f5f5;
+ }
+
+ h2,
+ h1 {
+     text-align: center;
+     margin-bottom: 20px;
+     font-size: 150%;
+ }
+
+ h1 {
+     font-size: 200%;
+ }
+
+ /* Grid container */
+ .grid-container {
+     display: grid;
+     grid-template-columns: repeat(10, 1fr);
+     /* 6 equal columns */
+     gap: 10px;
+     /* spacing between cells */
+     max-width: 890px;
+     margin: 0 auto;
+ }
+
+ /* Individual grid cells */
+ .grid-item,
+ .grid-item-abc,
+ .grid-item-123,
+ .highLight,
+ .number-high-light,
+ .abc-high-light,
+ .n123-high-light {
+     background-color: black;
+     color: white;
+     padding: 20px;
+     text-align: center;
+     border-radius: 10px;
+     font-weight: bolder;
+     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+ }
+
+ .grid-container .number-high-light {
+     background-color: white;
+     color: black;
+     border-radius: 10px;
+ }
+
+ .grid-container .abc-high-light {
+     background-color: red;
+     color: white;
+     border-radius: 10px;
+ }
+
+ .grid-container .n123-high-light {
+     background-color: white;
+     color: black;
+     border-radius: 10px;
+ }
+
+ div.grid-item-abc {
+     background-color: white;
+     color: black;
+     border: solid 1px red;
+
+ }
+
+ div.grid-item-123 {
+     background-color: white;
+     color: black;
+     border: solid 1px black;
+ }
